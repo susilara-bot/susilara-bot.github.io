@@ -126,3 +126,72 @@ h2 { margin-bottom: 12px; color: var(--purple-dark); font-size: clamp(2rem, 3.5v
   .orbit-two { width: 260px; height: 145px; }
   .hero-art { min-height: 230px; }
 }
+
+/* NUEVA SECCION: MIS AREAS FAVORITAS */
+
+.favorites {
+  padding: 70px 10%;
+  text-align: center;
+  background: #f5effb;
+}
+
+.favorites h2 {
+  color: #7654a5;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.favorite-preview {
+  max-width: 520px;
+  margin: 30px auto 0;
+  padding: 30px;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 8px 25px #7654a522;
+}
+
+.favorite-preview label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #7654a5;
+}
+
+.favorite-preview select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbb9df;
+  border-radius: 10px;
+  font: inherit;
+  background: white;
+}
+
+.development {
+  margin-top: 22px;
+  color: #8a62b2;
+  font-weight: bold;
+}
+
+.favorite-preview button {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 20px;
+  background: #7654a5;
+  color: white;
+  font: inherit;
+}
+
+.favorite-preview button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 520px) {
+  .favorites {
+    padding: 50px 7%;
+  }
+
+  .favorite-preview {
+    padding: 20px;
+  }
+}

@@ -101,30 +101,84 @@
       <p class="closing-quote">“La psicología no solo cambia vidas, también construye una mejor sociedad”.</p>
       <a class="button button-secondary" href="#inicio">Volver al inicio ↑</a>
     </section> 
-    <section class="favorites" id="favoritas">
-      <p class="eyebrow">TU ESPACIO DE INTERESES</p>
-      <h2>Mis áreas favoritas 💜</h2>
-      <p>Selecciona la especialidad de Psicología que más te interese.</p>
+   
+<section class="favorites" id="favoritas">
+  <p class="eyebrow">TU ESPACIO DE INTERESES</p>
+  <h2>Mis áreas favoritas 💜</h2>
+  <p>Inicia sesión para guardar tus especialidades de Psicología.</p>
 
-      <div class="favorite-preview">
-        <label for="area-favorita">Área de interés:</label>
+  <div class="favorite-preview">
 
-        <select id="area-favorita">
-          <option>Psicología clínica</option>
-          <option>Psicología educativa</option>
-          <option>Psicología organizacional</option>
-          <option>Psicología social</option>
-        </select>
+    <div class="auth-box">
+      <h3>Tu cuenta Mente Sana</h3>
 
-        <p class="development">Función en desarrollo</p>
+      <label for="auth-email">Correo electrónico:</label>
+      <input
+        type="email"
+        id="auth-email"
+        placeholder="tu correo electrónico"
+        required
+      >
 
-        <p>Próximamente podrás guardar tus áreas favoritas en tu perfil.</p>
+      <label for="auth-password">Contraseña:</label>
+      <input
+        type="password"
+        id="auth-password"
+        placeholder="Mínimo 6 caracteres"
+        minlength="6"
+        required
+      >
 
-        <button type="button" disabled>
-          Guardar mi favorita
+      <div class="auth-buttons">
+        <button type="button" id="btn-register">
+          Crear cuenta
+        </button>
+
+        <button type="button" id="btn-login">
+          Iniciar sesión
         </button>
       </div>
-    </section>
+
+      <p id="auth-message" role="status">
+        Regístrate o inicia sesión para continuar.
+      </p>
+    </div>
+
+    <div id="user-panel" hidden>
+      <h3>¡Bienvenida a Mente Sana! 💜</h3>
+      <p id="user-email"></p>
+
+      <button type="button" id="btn-logout">
+        Cerrar sesión
+      </button>
+    </div>
+
+    <div id="favorites-panel" hidden>
+      <hr>
+
+      <label for="area-favorita">
+        Selecciona tu área de interés:
+      </label>
+
+      <select id="area-favorita">
+        <option value="Psicología clínica">Psicología clínica</option>
+        <option value="Psicología educativa">Psicología educativa</option>
+        <option value="Psicología organizacional">Psicología organizacional</option>
+        <option value="Psicología social">Psicología social</option>
+      </select>
+
+      <button type="button" id="btn-save-favorite">
+        Guardar mi favorita 💜
+      </button>
+
+      <p id="favorite-message" role="status"></p>
+
+      <h3>Mis especialidades guardadas</h3>
+      <ul id="favorites-list"></ul>
+    </div>
+
+  </div>
+</section>
 
   </main>
 

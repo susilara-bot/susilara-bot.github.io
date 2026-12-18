@@ -195,3 +195,141 @@ h2 { margin-bottom: 12px; color: var(--purple-dark); font-size: clamp(2rem, 3.5v
     padding: 20px;
   }
 }
+
+/* ==================================
+   MENTE SANA - AUTENTICACION
+================================== */
+
+.auth-box {
+  padding: 25px;
+  margin-bottom: 25px;
+  background: #fcf9fd;
+  border: 1px solid #eee5f5;
+  border-radius: 18px;
+  text-align: left;
+}
+
+.auth-box h3,
+#user-panel h3,
+#favorites-panel h3 {
+  color: #49345f;
+  margin-bottom: 18px;
+}
+
+.auth-box label {
+  display: block;
+  margin: 12px 0 6px;
+  color: #7654a5;
+  font-weight: bold;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbb9df;
+  border-radius: 10px;
+  font: inherit;
+  background: white;
+  color: #332b3d;
+}
+
+.auth-box input:focus,
+.favorite-preview select:focus {
+  outline: 2px solid #b18bd1;
+  outline-offset: 2px;
+}
+
+.auth-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.auth-buttons button,
+#btn-logout,
+#btn-save-favorite {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #7654a5;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+
+.auth-buttons button:hover,
+#btn-logout:hover,
+#btn-save-favorite:hover {
+  background: #49345f;
+  transform: translateY(-2px);
+}
+
+.auth-buttons button:disabled,
+#btn-save-favorite:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+#auth-message,
+#favorite-message {
+  margin-top: 15px;
+  color: #7654a5;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+#user-panel {
+  padding: 20px;
+  margin-top: 20px;
+  background: #eee7f8;
+  border-radius: 16px;
+}
+
+#user-email {
+  overflow-wrap: anywhere;
+  color: #706879;
+}
+
+#favorites-panel {
+  margin-top: 25px;
+  text-align: left;
+}
+
+#favorites-panel hr {
+  border: 0;
+  border-top: 1px solid #e5d9ef;
+  margin: 25px 0;
+}
+
+#btn-save-favorite {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+}
+
+#favorites-list {
+  padding-left: 22px;
+  color: #554c60;
+}
+
+#favorites-list li {
+  padding: 8px 0;
+}
+
+@media (max-width: 520px) {
+  .auth-box {
+    padding: 18px;
+  }
+
+  .auth-buttons {
+    flex-direction: column;
+  }
+
+  .auth-buttons button {
+    width: 100%;
+  }
+}
